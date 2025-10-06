@@ -1,0 +1,25 @@
+{
+  "name": "fql",
+  "version": "0.1.0",
+  "description": "File Query Language - A SQL-like query language for JSON files",
+  "main": "dist/index.js",
+  "module": "dist/index.esm.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "dev": "bun run index.ts",
+    "test": "bun test",
+    "lint": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "keywords": ["query", "json", "sql", "parser", "lexer", "ast"],
+  "author": "Edward Alexander Rodríguez Londoño",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}

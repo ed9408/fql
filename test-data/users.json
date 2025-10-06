@@ -1,0 +1,72 @@
+[
+  {
+    "_id": "68e188373d6b375b2b4f74da",
+    "active": false,
+    "age": 35,
+    "first_name": "Everett",
+    "last_name": "Skinner",
+    "gender": "male",
+    "email": "everettskinner@wrapture.com",
+    "registered": "2019-11-02T08:29:37 +05:00"
+  },
+  {
+    "_id": "68e18837a34c7d5b1deb42f4",
+    "active": true,
+    "age": 38,
+    "first_name": "Elinor",
+    "last_name": "Graves",
+    "gender": "female",
+    "email": "elinorgraves@wrapture.com",
+    "registered": "2018-10-19T07:05:20 +05:00"
+  },
+  {
+    "_id": "68e18837687d507e42f12efe",
+    "active": false,
+    "age": 37,
+    "first_name": "Prince",
+    "last_name": "Juarez",
+    "gender": "male",
+    "email": "princejuarez@wrapture.com",
+    "registered": "2024-02-19T04:42:38 +05:00"
+  },
+  {
+    "_id": "68e18837ae00c2a4c1c26909",
+    "active": true,
+    "age": 37,
+    "first_name": "Puckett",
+    "last_name": "Good",
+    "gender": "male",
+    "email": "puckettgood@wrapture.com",
+    "registered": "2024-03-24T07:26:00 +05:00"
+  },
+  {
+    "_id": "68e18837932c35e320876d6c",
+    "active": false,
+    "age": 31,
+    "first_name": "Walters",
+    "last_name": "Peters",
+    "gender": "male",
+    "email": "walterspeters@wrapture.com",
+    "registered": "2020-05-14T12:45:12 +05:00"
+  },
+  {
+    "_id": "68e1883776cd4adaaf382f5f",
+    "active": true,
+    "age": 23,
+    "first_name": "Gregory",
+    "last_name": "Hubbard",
+    "gender": "male",
+    "email": "gregoryhubbard@wrapture.com",
+    "registered": "2014-03-27T06:08:13 +05:00"
+  },
+  {
+    "_id": "68e1883750a51e2fdc2ed225",
+    "active": false,
+    "age": 21,
+    "first_name": "Rosetta",
+    "last_name": "Mccormick",
+    "gender": "female",
+    "email": "rosettamccormick@wrapture.com",
+    "registered": "2025-06-02T10:20:52 +05:00"
+  }
+]
