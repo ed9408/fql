@@ -53,24 +53,14 @@ bun install
 ### Basic Query
 
 ```typescript
-import { Tokenizer, Parser, SemanticAnalyzer, PlanBuilder } from './src';
+import { FQL } from './src';
 
 const query = 'GET * FROM "data.json" WHERE age > 18';
-
-const tokenizer = new Tokenizer(query);
-const tokens = tokenizer.tokenize();
-
-const parser = new Parser(tokens);
-const ast = parser.parseQuery();
-
 const schema = { age: 'number', name: 'string' };
-const analyzer = new SemanticAnalyzer(schema);
-analyzer.analyze(ast);
 
-const planBuilder = new PlanBuilder(ast);
-const plan = planBuilder.build();
+const fql = new FQL(schema);
+const result = await fql.execute(query);
 
-const result = await plan.execute();
 console.log(result);
 ```
 
